@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.env
+
+# Model cache (too large for git)
+models/
+*.bin
+*.safetensors
+*.onnx
+
+# Generated audio outputs
+output_*.wav
+output_*.mp3
+
+# Speaker embeddings cache (regenerated automatically)
+data/speaker_embeddings.pkl
+
+# ChromaDB persistent storage (optional - comment out if you want persistence)
+# data/memories/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Hugging Face cache
+~/.cache/huggingface/
+
+# Logs
+*.log
